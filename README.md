@@ -2,9 +2,11 @@
 
 ตัวดาวน์โหลดและติดตั้งเกม **Grand Theft Auto VI (PC Edition)** ภาษาไทย สำหรับ Windows 64-bit
 
+![BPAG Downloader by.mango](preview.jpg)
+
 ## ดาวน์โหลด
 
-ดาวน์โหลดตัวติดตั้งเวอร์ชันล่าสุดได้ที่ปุ่มด้านล่าง:
+ดาวน์โหลดตัวติดตั้งเวอร์ชันล่าสุดได้ที่ลิงก์ด้านล่าง:
 
 - **[ดาวน์โหลด BPAG-Downloader-Setup.exe (v1.0.0)](https://github.com/fgvur25-creator/bpag-downloader/releases/latest/download/BPAG-Downloader-Setup.exe)**
 - หรือดูรายการเวอร์ชันทั้งหมดที่หน้า **[Releases](https://github.com/fgvur25-creator/bpag-downloader/releases)**
